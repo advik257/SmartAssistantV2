@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+psycopg[binary,pool]
+pgvector
+python-dotenv
+cohere
+langchain-groq
+langgraph
+langchain-core
+langchain-mcp-adapters
+mcp
+bcrypt
+tavily-python
+requests
+pydantic
